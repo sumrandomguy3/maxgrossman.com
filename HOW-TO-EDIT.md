@@ -15,7 +15,7 @@ on github.com.
 |---|---|
 | Homepage (hero, work cards, about, contact) | `index.html` |
 | Restoration page | `restoration.html` |
-| A portfolio page | `seating.html`, `tables.html`, `casework.html`, `library-steps.html`, `metalwork.html`, `theater-sets.html` |
+| A portfolio page | `seating.html`, `tables.html`, `casework.html`, `built-ins.html`, `library-steps.html`, `metalwork.html`, `theater-sets.html` |
 | Shop front page | `shop.html` |
 | One product | `shop-<product-name>.html` (e.g. `shop-spoon.html`) |
 | The nav bar at the top of every page | `partials/nav.html` (see "Nav & footer" below) |
